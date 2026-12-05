@@ -120,3 +120,7 @@ Thus, a Chat with LLM application using the Falcon language model and Gradio Blo
 
 ### RESULT:
 Thus, a Chat with LLM application using the Falcon language model and Gradio Blocks framework was successfully developed and deployed, enabling interactive conversations with real-time response generation.
+
+
+### RESULT:
+Thus, a Chat with LLM application using the Falcon language model and Gradio Blocks framework was successfully developed and deployed, enabling interactive conversations with real-time response generation.
