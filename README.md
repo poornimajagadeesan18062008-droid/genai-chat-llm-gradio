@@ -104,6 +104,7 @@ gr.close_all()
 ### RESULT:
 Thus, a Chat with LLM application using the Falcon language model and Gradio Blocks framework was successfully developed and deployed, enabling interactive conversations with real-time response generation.
 
+<img width="959" height="465" alt="image" src="https://github.com/user-attachments/assets/35265fbd-eefe-4341-958d-225456038b87" />
 
 
 ### RESULT:
